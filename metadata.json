@@ -1,0 +1,5 @@
+{
+  "name": "YOKATV 后台",
+  "description": "A sophisticated management dashboard for YOKATV inspired by Element UI design principles, featuring Event Tracking, Ad Management, and User RBAC modules with AI-powered content assistance.",
+  "requestFramePermissions": []
+}
