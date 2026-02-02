@@ -15,20 +15,35 @@ export interface UserEvent {
   username: string;
   eventName: string;
   os: string;
-  browser: string;
+  version: string;
   timestamp: string;
   ip: string;
+}
+
+export interface UserGroup {
+  id: string;
+  name: string;
+  os: string[]; // ['iOS', 'Android', ...]
+  locations: string[]; // ['USA', 'Japan', ...]
+  membershipStatus: string[]; // ['Premium', 'None', ...]
+  userCount: number;
+  createTime: string;
 }
 
 export interface AdItem {
   id: string;
   title: string;
-  platform: 'Facebook' | 'Google' | 'TikTok' | 'Twitter';
+  location: string; // 发布位置
   status: 'Published' | 'Draft' | 'Ended';
   budget: number;
   clicks: number;
   conversions: number;
   createTime: string;
+  startTime: string; // 上架时间
+  endTime: string;   // 下架时间
+  targetAudience: string; // 针对人群 (可以是内置名称或群组ID)
+  targetSystem: string[]; // 针对系统
+  jumpUrl: string; // 跳转地址
 }
 
 export interface UserItem {

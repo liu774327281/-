@@ -42,8 +42,9 @@ export const MENU_ITEMS = [
     title: '用户管理',
     icon: 'fa-solid fa-users-gear',
     children: [
-      { title: '角色权限管理', path: '/users/roles' },
-      { title: '用户列表', path: '/users/list' }
+      { title: '角色管理', path: '/users/roles' },
+      { title: '用户列表', path: '/users/list' },
+      { title: '用户群组', path: '/users/groups' }
     ]
   }
 ];
